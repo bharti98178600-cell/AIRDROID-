@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AirDroid Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+<h2>📡 AirDroid Clone</h2>
+
+<p>Your ID: <span id="myid">Loading...</span></p>
+
+<input type="text" id="peerid" placeholder="Enter Friend ID">
+<button onclick="connectPeer()">Connect</button>
+
+<br><br>
+
+<button onclick="startCamera()">🎥 Camera</button>
+<button onclick="startScreen()">🖥️ Screen</button>
+
+<br><br>
+
+<video id="video" autoplay playsinline width="300" style="border:1px solid black;"></video>
+
+<!-- ✅ Working PeerJS CDN -->
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.2/dist/peerjs.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
